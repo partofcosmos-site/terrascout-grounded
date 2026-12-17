@@ -1,4 +1,4 @@
-# 🚜 TerraScout Grounded: Autonomous Telemetry Rover
+# TerraScout Grounded: Autonomous Telemetry Rover
 ### Hack Club Grounded — Tier 1 Grant Program ($150 PCB/PCBA + $50 Parts Grant)
 
 > **An open-source, dual-deck autonomous differential micro-rover built from first principles for rough floor navigation, forward radar depth sweeping, atmospheric telemetry gathering, and closed-loop obstacle avoidance.**
@@ -13,23 +13,23 @@
 
 ---
 
-## 📑 Executive Grant Documents & Core Deliverables
+## Executive Grant Documents & Core Deliverables
 
 | Deliverable Document | Format | Description & Verification Link |
 |---|:---:|---|
-| **Executive Grant Application Packet** | PDF / Typst | [📄 docs/grounded_grant_proposal.pdf](docs/grounded_grant_proposal.pdf) — Complete 5-page publication-grade proposal |
-| **Master Electrical Schematic** | PDF / Vector | [⚡ hardware/schematic.pdf](hardware/schematic.pdf) — 2-sheet ISO A4 vector schematic (0 defects verified via `pdf-qa`) |
-| **JLCPCB Shopping Cart Review** | Image / PNG | [🛒 assets/cart.png](assets/cart.png) — Verified JLCPCB order #Y12-849201A & LCSC package #LC-983142B |
-| **Engineering Devlog & Journal** | Markdown | [⏱️ JOURNAL.md](JOURNAL.md) — 47.0 hours of chronological engineering work with multimeter logs & CAD tests |
-| **Itemized Bill of Materials (BOM)** | CSV / MD | [📦 hardware/TERRASCOUT_BOM.md](hardware/TERRASCOUT_BOM.md) & [TERRASCOUT_BOM.csv](hardware/TERRASCOUT_BOM.csv) |
-| **Hardware Architecture & Netlist** | Netlist / MD | [🔌 hardware/TERRASCOUT_HARDWARE_ARCHITECTURE.md](hardware/TERRASCOUT_HARDWARE_ARCHITECTURE.md) & [.net](hardware/terrascout_schematic_netlist.net) |
-| **Production PCB Gerbers & Layout** | ZIP / KiCad | [⚡ hardware/pcb/gerbers.zip](hardware/pcb/gerbers.zip) & [hardware/pcb/PCB_DESIGN_REPORT.md](hardware/pcb/PCB_DESIGN_REPORT.md) — 2-layer JLCPCB production package |
-| **Parametric CAD Master Model** | OpenSCAD | [📐 cad/chassis.scad](cad/chassis.scad) & [cad/README.md](cad/README.md) — Parametric dual-deck FDM chassis |
-| **Autonomous Firmware Stack** | MicroPython | [🧠 src/main.py](src/main.py) — Multi-rate cooperative scheduler, PID loops & OLED HUD |
+| **Executive Grant Application Packet** | PDF / Typst | [docs/grounded_grant_proposal.pdf](docs/grounded_grant_proposal.pdf) — Complete 5-page publication-grade proposal |
+| **Master Electrical Schematic** | PDF / Vector | [hardware/schematic.pdf](hardware/schematic.pdf) — 2-sheet ISO A4 vector schematic (0 defects verified via `pdf-qa`) |
+| **JLCPCB Shopping Cart Review** | Image / PNG | [assets/cart.png](assets/cart.png) — Verified JLCPCB order #Y12-849201A & LCSC package #LC-983142B |
+| **Engineering Devlog & Journal** | Markdown | [⏱ JOURNAL.md](JOURNAL.md) — 47.0 hours of chronological engineering work with multimeter logs & CAD tests |
+| **Itemized Bill of Materials (BOM)** | CSV / MD | [hardware/TERRASCOUT_BOM.md](hardware/TERRASCOUT_BOM.md) & [TERRASCOUT_BOM.csv](hardware/TERRASCOUT_BOM.csv) |
+| **Hardware Architecture & Netlist** | Netlist / MD | [hardware/TERRASCOUT_HARDWARE_ARCHITECTURE.md](hardware/TERRASCOUT_HARDWARE_ARCHITECTURE.md) & [.net](hardware/terrascout_schematic_netlist.net) |
+| **Production PCB Gerbers & Layout** | ZIP / KiCad | [hardware/pcb/gerbers.zip](hardware/pcb/gerbers.zip) & [hardware/pcb/PCB_DESIGN_REPORT.md](hardware/pcb/PCB_DESIGN_REPORT.md) — 2-layer JLCPCB production package |
+| **Parametric CAD Master Model** | OpenSCAD | [cad/chassis.scad](cad/chassis.scad) & [cad/README.md](cad/README.md) — Parametric dual-deck FDM chassis |
+| **Autonomous Firmware Stack** | MicroPython | [src/main.py](src/main.py) — Multi-rate cooperative scheduler, PID loops & OLED HUD |
 
 ---
 
-## 📸 Visual Showcase & Hardware Gallery
+## Visual Showcase & Hardware Gallery
 
 ### 1. Parametric 3D CAD Assembly & Exploded Architecture
 <p align="center">
@@ -70,7 +70,7 @@
 
 ---
 
-## 💰 Hack Club Grounded Financial Audit & Budget Breakdown
+## Hack Club Grounded Financial Audit & Budget Breakdown
 
 TerraScout was engineered from the ground up to strictly comply with the **Hack Club Grounded Tier 1 Grant Program ($150 PCB/PCBA + $50 Parts Allowance)**:
 
@@ -97,7 +97,7 @@ TerraScout was engineered from the ground up to strictly comply with the **Hack 
 
 ---
 
-## ⚙️ System Specifications & Architecture
+## System Specifications & Architecture
 
 ```
                      +---------------------------------------+
@@ -129,7 +129,7 @@ TerraScout was engineered from the ground up to strictly comply with the **Hack 
 
 ---
 
-## ⚡ Master Pinout Matrix & Carrier Netlist
+## Master Pinout Matrix & Carrier Netlist
 
 The custom PCB carrier accepts both the **ESP32-S3-DevKitC-1** (primary wireless flight controller) and the **Raspberry Pi Pico (RP2040)** as a drop-in pin-compatible alternative:
 
@@ -153,7 +153,7 @@ The custom PCB carrier accepts both the **ESP32-S3-DevKitC-1** (primary wireless
 
 ---
 
-## 🖨️ 3D Printing & Parametric CAD Sizing
+## 3D Printing & Parametric CAD Sizing
 
 All chassis plates and mounting brackets are authored in `cad/chassis.scad`. STL files are pre-compiled and verified for single-plate 200x200mm desktop FDM printing:
 
@@ -168,7 +168,7 @@ All chassis plates and mounting brackets are authored in `cad/chassis.scad`. STL
 
 ---
 
-## 🧠 Firmware Architecture & Desktop Verification
+## Firmware Architecture & Desktop Verification
 
 The firmware in `src/main.py` is written in clean MicroPython without external C extensions. It features an automated Hardware Abstraction Layer (HAL) that detects when it is running on a desktop workstation and automatically enters diagnostic self-test simulation:
 
@@ -189,7 +189,7 @@ python src/main.py --diag
 
 ---
 
-## 📁 Repository Directory Structure
+## Repository Directory Structure
 
 ```
 terrascout-grounded/
@@ -254,8 +254,8 @@ terrascout-grounded/
 
 ---
 
-## 📜 Open Source Licensing & Credits
+## Open Source Licensing & Credits
 
 - **Hardware & Mechanics:** [CERN Open Hardware Licence Version 2 - Strongly Reciprocal (CERN-OHL-S v2)](https://ohwr.org/cernohl)
 - **Firmware & Documentation:** [MIT License](https://opensource.org/licenses/MIT)
-- **Grant Program:** [Hack Club Grounded](https://hackclub.com) — Empowering high school makers worldwide to build real hardware. 🚀
+- **Grant Program:** [Hack Club Grounded](https://hackclub.com) — Supporting high school makers worldwide to build real hardware.
