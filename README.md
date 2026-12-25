@@ -1,12 +1,25 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/partofcosmos-site/terrascout-grounded/master/.github/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/partofcosmos-site/terrascout-grounded/master/.github/banner-light.svg">
-  <img alt="terrascout-grounded: Dual-deck differential micro-rover PCB, OpenSCAD chassis, and firmware." src="https://raw.githubusercontent.com/partofcosmos-site/terrascout-grounded/master/.github/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/partofcosmos-site/terrascout-grounded/master/.github/banner-dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/partofcosmos-site/terrascout-grounded/master/.github/banner-light.svg?v=2">
+  <img alt="terrascout-grounded: Dual-deck differential micro-rover PCB, OpenSCAD chassis, and firmware." src="https://raw.githubusercontent.com/partofcosmos-site/terrascout-grounded/master/.github/banner-light.svg?v=2" width="100%">
 </picture>
 
 # TerraScout Grounded
 
 A dual-deck differential micro-rover built for the Hack Club Grounded hardware grant (ESP32-S3 / RP2040 Pico, custom 2-layer JLCPCB board, OpenSCAD chassis, and MicroPython firmware).
+
+## Hardware & Telemetry Views
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="cad/assembly.png" alt="TerraScout 3D Assembly" width="100%"><br/><sub>Dual-deck 3D assembly (OpenSCAD)</sub></td>
+    <td width="50%" align="center"><img src="cad/exploded.png" alt="Exploded Chassis" width="100%"><br/><sub>Exploded mechanical stack</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="cad/cross_section.png" alt="Cross Section" width="100%"><br/><sub>Internal deck clearance cross-section</sub></td>
+    <td width="50%" align="center"><img src="assets/telemetry_benchmark.png" alt="Telemetry Benchmark" width="100%"><br/><sub>Telemetry benchmark</sub></td>
+  </tr>
+</table>
 
 ## Files & documents
 - Grant proposal: [docs/grounded_grant_proposal.pdf](docs/grounded_grant_proposal.pdf)
