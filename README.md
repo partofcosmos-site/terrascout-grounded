@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/partofcosmos-site/terrascout-grounded/master/.github/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/partofcosmos-site/terrascout-grounded/master/.github/banner-light.svg">
+  <img alt="terrascout-grounded: Dual-deck differential micro-rover PCB, OpenSCAD chassis, and firmware." src="https://raw.githubusercontent.com/partofcosmos-site/terrascout-grounded/master/.github/banner-light.svg" width="100%">
+</picture>
+
 # TerraScout Grounded
 
 A dual-deck differential micro-rover built for the Hack Club Grounded hardware grant (ESP32-S3 / RP2040 Pico, custom 2-layer JLCPCB board, OpenSCAD chassis, and MicroPython firmware).
